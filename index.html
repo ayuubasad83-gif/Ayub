@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>welcome to my restuarant</title>
+
+    <!-- Internal CSS -->
+    <style>
+        * {
+            font-family: Arial, sans-serif; /* Universal selector */
+        }
+
+        #logo {
+            color: blue; /* Color name */
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .special {
+            background-color: rgba(0, 0, 0, 0.1); /* RGBA */
+            padding: 10px;
+            margin: 10px;
+            font-style: italic;
+        }
+
+        nav a {   /* Descendant selector */
+            text-decoration: none;
+            margin: 10px;
+            color: rgb(255, 0, 0); /* RGB */
+        }
+
+        footer {
+            background-color: hsl(200, 50%, 40%); /* HSL */
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .hours {
+            float: right;
+            width: 200px;
+            background-color: #f4f4f4; /* Hex */
+            padding: 10px;
+        }
+
+        h1, h2 {
+            text-align: center;
+        }
+    </style>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1 id="logo">xamar jajab Taste Restaurant</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+    </ul>
+</nav>
+
+<main>
+    <div class="hours">
+        <h3>Hours of Operation</h3>
+        <p>8:00 AM - 10:00 PM</p>
+    </div>
+
+    <div>
+        <h2>Welcome to <x class="jajab"></x> Restaurant</h2>
+        <p>We serve the <span style="color:red;">best</span> Somali food in town. <!-- Inline CSS --></p>
+    </div>
+
+    <div class="special">
+        <h3>Special Offers</h3>
+        <p>Buy 1 Bariis, Get Free Juice!</p>
+    </div>
+
+    <div>
+        <h3>Top 3 Best Sellers</h3>
+        <ol>
+            <li>Bariis Iskukaris</li>
+            <li>beer geel</li>
+            <li>Hilib Ari</li>
+        </ol>
+    </div>
+</main>
+<img src="IMG_5637.HEIC" style="width: 300px; height: 200px; ;"  alt="" />
+<footer>
+    <p>&copy; 2026 Somali Taste Restaurant</p>
+</footer>
+
+</body>
+</html>
